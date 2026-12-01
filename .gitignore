@@ -1,0 +1,21 @@
+# created by virtualenv automatically
+# Виртуальное окружение (там лежат библиотеки, они весят гигабайты)
+.venv/
+pyvenv.cfg
+
+# Кэш Python
+__pycache__/
+
+# Сгенерированные файлы с данными (они не нужны в репозитории)
+books.csv
+books.xlsx
+*.xlsx
+*.csv
+
+# Временные файлы от LibreOffice Calc (лок-файл)
+.~lock.*#
+
+# Служебный файл от системы или PyCharm
+CACHEDIR.TAG
+
+.idea/
